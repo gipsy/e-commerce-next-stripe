@@ -1,4 +1,8 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# e-commerce-next-stripe
+
+A Next.js storefront for **art prints**: browse products from Sanity CMS, add items to a cart (Zustand), check out with **Stripe** card payments, and view order history. **Clerk** handles sign-in and sign-up; new shoppers are synced to Sanity as users. An embedded Sanity Studio at `/admin` manages products, users, and orders.
+
+**Stack:** Next.js 14 · TypeScript · Tailwind CSS · Sanity · Clerk · Stripe
 
 ## Getting Started
 
